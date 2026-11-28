@@ -10,3 +10,6 @@ backend/*.db
 backend/*.db-shm
 backend/*.db-wal
 .DS_Store
+.env.*
+!.env.example
+*.log
