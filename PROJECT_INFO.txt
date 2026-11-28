@@ -1,0 +1,6 @@
+VyapaarAI — Voice-first business assistant for Indian small shops.
+Stack: React + Vite frontend, FastAPI backend, SQLite database.
+Run on Windows: double-click START_VYAPAARAI.bat (Python 3.12 + Node.js required).
+Local app: http://localhost:5173/
+API health: http://127.0.0.1:8000/api/health
+No API keys required for the current prototype.
